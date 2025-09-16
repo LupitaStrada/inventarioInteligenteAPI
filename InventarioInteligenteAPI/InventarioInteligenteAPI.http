@@ -1,0 +1,6 @@
+@InventarioInteligenteAPI_HostAddress = http://localhost:5157
+
+GET {{InventarioInteligenteAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
